@@ -6,6 +6,8 @@
 
 **零依赖的 CSV 敏感信息检测与脱敏命令行工具。** 把一份客户表交给外包、导入测试环境或者发给合作方之前，一条命令把手机号、身份证号、邮箱、银行卡号、姓名批量脱敏，并留下可审计的报告。
 
+> **English summary**: A zero-dependency CLI that detects and masks PII in CSV files — Chinese mobile numbers, ID cards (with checksum validation), emails, bank cards (Luhn), names — with `mask / hash / drop / keep` strategies, an audit report and GB18030 input detection. 26 tests.
+
 ```
 $ python -m datamask mask examples/sample.csv -o out.csv
 输入 examples/sample.csv：8 行 × 8 列

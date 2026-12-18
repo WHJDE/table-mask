@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "table-mask"
+version = "0.1.0"
+description = "Zero-dependency CLI to detect and mask PII in CSV files (phone, ID card, email, bank card, name)."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+
+[project.scripts]
+datamask = "datamask.cli:main"
+
+[tool.setuptools]
+packages = ["datamask"]

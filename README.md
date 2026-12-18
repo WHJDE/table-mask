@@ -1,5 +1,9 @@
 # table-mask
 
+[![tests](https://github.com/WHJDE/table-mask/actions/workflows/ci.yml/badge.svg)](https://github.com/WHJDE/table-mask/actions/workflows/ci.yml)
+[![python](https://img.shields.io/badge/python-3.10%2B-3776ab)](https://www.python.org/)
+[![license](https://img.shields.io/badge/license-MIT-green)](LICENSE)
+
 **零依赖的 CSV 敏感信息检测与脱敏命令行工具。** 把一份客户表交给外包、导入测试环境或者发给合作方之前，一条命令把手机号、身份证号、邮箱、银行卡号、姓名批量脱敏，并留下可审计的报告。
 
 ```
